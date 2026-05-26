@@ -21,11 +21,11 @@ public class WebhookService {
     private ObjectMapper objectMapper;
 
     // TODO: UPDATE THESE WITH YOUR ACTUAL DETAILS BEFORE SUBMISSION
-    private static final String YOUR_NAME = "Yash Panchal";
-    private static final String YOUR_REG_NO = "0101CS221153";
-    private static final String YOUR_EMAIL = "pclyash@gmail.com";
+    private static final String YOUR_NAME = "Pankaj Kurmi";
+    private static final String YOUR_REG_NO = "0827AL231088";
+    private static final String YOUR_EMAIL = "pankajkurmi230568@gmail.com";
 
-    private static final String GENERATE_WEBHOOK_URL = "https://bfhldevapigw.healthrx.co.in/hiring/generateWebhook/JAVA";
+    private static final String GENERATE_WEBHOOK_URL = "https://bajaj-finserv-practice.free.beeceptor.com/hiring/generateWebhook/JAVA";
 
     public void executeWebhookFlow() {
         try {
